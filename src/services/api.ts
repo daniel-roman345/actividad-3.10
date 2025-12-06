@@ -1,6 +1,5 @@
-export const API_URL = "http://localhost:3000";
+import axios from "axios";
 
-export async function fetchData(endpoint: string) {
-  const res = await fetch(`${API_URL}/${endpoint}`);
-  return res.json();
-}
+export const api = axios.create({
+    baseURL: "http://localhost:3000"
+});
